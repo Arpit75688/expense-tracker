@@ -1,0 +1,1 @@
+{"dependencies":{"cors":"^2.8.5","express":"^4.19.2","jsonwebtoken":"^9.0.2","mongodb":"^6.8.0"},"main":"src/server.js","name":"expense-tracker-backend","scripts":{"start":"node src/server.js","test":"node test-api.js"},"type":"commonjs","version":"1.0.0"}
